@@ -1,6 +1,11 @@
 # fitsense_app
 
-A new Flutter project.
+A Flutter project.
+
+# backend_API
+
+Backend API:
+https://github.com/rakyanrossi/backend_FitSense
 
 ## Getting Started
 
